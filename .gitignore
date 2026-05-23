@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+evc-clean-push/
+temporary screenshots/
+.DS_Store
+Thumbs.db
+# Allow brand assets
+!brand_assets/*.png
+!brand_assets/*.jpg
